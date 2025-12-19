@@ -1,0 +1,114 @@
+﻿  openglathome.cpp
+C:\Users\Евгений\source\repos\openglathome\openglathome\openglathome.cpp(57,23): warning C4244: =: преобразование "t" в "t", возможна потеря данных
+C:\Users\Евгений\source\repos\openglathome\openglathome\openglathome.cpp(57,23): warning C4244:         with
+C:\Users\Евгений\source\repos\openglathome\openglathome\openglathome.cpp(57,23): warning C4244:         [
+C:\Users\Евгений\source\repos\openglathome\openglathome\openglathome.cpp(57,23): warning C4244:             t=int
+C:\Users\Евгений\source\repos\openglathome\openglathome\openglathome.cpp(57,23): warning C4244:         ]
+C:\Users\Евгений\source\repos\openglathome\openglathome\openglathome.cpp(57,23): warning C4244:         and
+C:\Users\Евгений\source\repos\openglathome\openglathome\openglathome.cpp(57,23): warning C4244:         [
+C:\Users\Евгений\source\repos\openglathome\openglathome\openglathome.cpp(57,23): warning C4244:             t=float
+C:\Users\Евгений\source\repos\openglathome\openglathome\openglathome.cpp(57,23): warning C4244:         ]
+C:\Users\Евгений\source\repos\openglathome\openglathome\openglathome.cpp(58,27): warning C4244: =: преобразование "t" в "t", возможна потеря данных
+C:\Users\Евгений\source\repos\openglathome\openglathome\openglathome.cpp(58,27): warning C4244:         with
+C:\Users\Евгений\source\repos\openglathome\openglathome\openglathome.cpp(58,27): warning C4244:         [
+C:\Users\Евгений\source\repos\openglathome\openglathome\openglathome.cpp(58,27): warning C4244:             t=int
+C:\Users\Евгений\source\repos\openglathome\openglathome\openglathome.cpp(58,27): warning C4244:         ]
+C:\Users\Евгений\source\repos\openglathome\openglathome\openglathome.cpp(58,27): warning C4244:         and
+C:\Users\Евгений\source\repos\openglathome\openglathome\openglathome.cpp(58,27): warning C4244:         [
+C:\Users\Евгений\source\repos\openglathome\openglathome\openglathome.cpp(58,27): warning C4244:             t=float
+C:\Users\Евгений\source\repos\openglathome\openglathome\openglathome.cpp(58,27): warning C4244:         ]
+C:\Users\Евгений\source\repos\openglathome\openglathome\openglathome.cpp(60,64): warning C4244: аргумент: преобразование "t" в "t", возможна потеря данных
+C:\Users\Евгений\source\repos\openglathome\openglathome\openglathome.cpp(60,64): warning C4244:         with
+C:\Users\Евгений\source\repos\openglathome\openglathome\openglathome.cpp(60,64): warning C4244:         [
+C:\Users\Евгений\source\repos\openglathome\openglathome\openglathome.cpp(60,64): warning C4244:             t=int
+C:\Users\Евгений\source\repos\openglathome\openglathome\openglathome.cpp(60,64): warning C4244:         ]
+C:\Users\Евгений\source\repos\openglathome\openglathome\openglathome.cpp(60,64): warning C4244:         and
+C:\Users\Евгений\source\repos\openglathome\openglathome\openglathome.cpp(60,64): warning C4244:         [
+C:\Users\Евгений\source\repos\openglathome\openglathome\openglathome.cpp(60,64): warning C4244:             t=float
+C:\Users\Евгений\source\repos\openglathome\openglathome\openglathome.cpp(60,64): warning C4244:         ]
+C:\Users\Евгений\source\repos\openglathome\openglathome\openglathome.cpp(60,49): warning C4244: аргумент: преобразование "t" в "t", возможна потеря данных
+C:\Users\Евгений\source\repos\openglathome\openglathome\openglathome.cpp(60,49): warning C4244:         with
+C:\Users\Евгений\source\repos\openglathome\openglathome\openglathome.cpp(60,49): warning C4244:         [
+C:\Users\Евгений\source\repos\openglathome\openglathome\openglathome.cpp(60,49): warning C4244:             t=int
+C:\Users\Евгений\source\repos\openglathome\openglathome\openglathome.cpp(60,49): warning C4244:         ]
+C:\Users\Евгений\source\repos\openglathome\openglathome\openglathome.cpp(60,49): warning C4244:         and
+C:\Users\Евгений\source\repos\openglathome\openglathome\openglathome.cpp(60,49): warning C4244:         [
+C:\Users\Евгений\source\repos\openglathome\openglathome\openglathome.cpp(60,49): warning C4244:             t=float
+C:\Users\Евгений\source\repos\openglathome\openglathome\openglathome.cpp(60,49): warning C4244:         ]
+C:\Users\Евгений\source\repos\openglathome\openglathome\openglathome.cpp(60,34): warning C4244: аргумент: преобразование "t" в "t", возможна потеря данных
+C:\Users\Евгений\source\repos\openglathome\openglathome\openglathome.cpp(60,34): warning C4244:         with
+C:\Users\Евгений\source\repos\openglathome\openglathome\openglathome.cpp(60,34): warning C4244:         [
+C:\Users\Евгений\source\repos\openglathome\openglathome\openglathome.cpp(60,34): warning C4244:             t=int
+C:\Users\Евгений\source\repos\openglathome\openglathome\openglathome.cpp(60,34): warning C4244:         ]
+C:\Users\Евгений\source\repos\openglathome\openglathome\openglathome.cpp(60,34): warning C4244:         and
+C:\Users\Евгений\source\repos\openglathome\openglathome\openglathome.cpp(60,34): warning C4244:         [
+C:\Users\Евгений\source\repos\openglathome\openglathome\openglathome.cpp(60,34): warning C4244:             t=float
+C:\Users\Евгений\source\repos\openglathome\openglathome\openglathome.cpp(60,34): warning C4244:         ]
+C:\Users\Евгений\source\repos\openglathome\openglathome\openglathome.cpp(61,64): warning C4244: аргумент: преобразование "t" в "t", возможна потеря данных
+C:\Users\Евгений\source\repos\openglathome\openglathome\openglathome.cpp(61,64): warning C4244:         with
+C:\Users\Евгений\source\repos\openglathome\openglathome\openglathome.cpp(61,64): warning C4244:         [
+C:\Users\Евгений\source\repos\openglathome\openglathome\openglathome.cpp(61,64): warning C4244:             t=int
+C:\Users\Евгений\source\repos\openglathome\openglathome\openglathome.cpp(61,64): warning C4244:         ]
+C:\Users\Евгений\source\repos\openglathome\openglathome\openglathome.cpp(61,64): warning C4244:         and
+C:\Users\Евгений\source\repos\openglathome\openglathome\openglathome.cpp(61,64): warning C4244:         [
+C:\Users\Евгений\source\repos\openglathome\openglathome\openglathome.cpp(61,64): warning C4244:             t=float
+C:\Users\Евгений\source\repos\openglathome\openglathome\openglathome.cpp(61,64): warning C4244:         ]
+C:\Users\Евгений\source\repos\openglathome\openglathome\openglathome.cpp(61,49): warning C4244: аргумент: преобразование "t" в "t", возможна потеря данных
+C:\Users\Евгений\source\repos\openglathome\openglathome\openglathome.cpp(61,49): warning C4244:         with
+C:\Users\Евгений\source\repos\openglathome\openglathome\openglathome.cpp(61,49): warning C4244:         [
+C:\Users\Евгений\source\repos\openglathome\openglathome\openglathome.cpp(61,49): warning C4244:             t=int
+C:\Users\Евгений\source\repos\openglathome\openglathome\openglathome.cpp(61,49): warning C4244:         ]
+C:\Users\Евгений\source\repos\openglathome\openglathome\openglathome.cpp(61,49): warning C4244:         and
+C:\Users\Евгений\source\repos\openglathome\openglathome\openglathome.cpp(61,49): warning C4244:         [
+C:\Users\Евгений\source\repos\openglathome\openglathome\openglathome.cpp(61,49): warning C4244:             t=float
+C:\Users\Евгений\source\repos\openglathome\openglathome\openglathome.cpp(61,49): warning C4244:         ]
+C:\Users\Евгений\source\repos\openglathome\openglathome\openglathome.cpp(61,34): warning C4244: аргумент: преобразование "t" в "t", возможна потеря данных
+C:\Users\Евгений\source\repos\openglathome\openglathome\openglathome.cpp(61,34): warning C4244:         with
+C:\Users\Евгений\source\repos\openglathome\openglathome\openglathome.cpp(61,34): warning C4244:         [
+C:\Users\Евгений\source\repos\openglathome\openglathome\openglathome.cpp(61,34): warning C4244:             t=int
+C:\Users\Евгений\source\repos\openglathome\openglathome\openglathome.cpp(61,34): warning C4244:         ]
+C:\Users\Евгений\source\repos\openglathome\openglathome\openglathome.cpp(61,34): warning C4244:         and
+C:\Users\Евгений\source\repos\openglathome\openglathome\openglathome.cpp(61,34): warning C4244:         [
+C:\Users\Евгений\source\repos\openglathome\openglathome\openglathome.cpp(61,34): warning C4244:             t=float
+C:\Users\Евгений\source\repos\openglathome\openglathome\openglathome.cpp(61,34): warning C4244:         ]
+C:\Users\Евгений\source\repos\openglathome\openglathome\openglathome.cpp(62,64): warning C4244: аргумент: преобразование "t" в "t", возможна потеря данных
+C:\Users\Евгений\source\repos\openglathome\openglathome\openglathome.cpp(62,64): warning C4244:         with
+C:\Users\Евгений\source\repos\openglathome\openglathome\openglathome.cpp(62,64): warning C4244:         [
+C:\Users\Евгений\source\repos\openglathome\openglathome\openglathome.cpp(62,64): warning C4244:             t=int
+C:\Users\Евгений\source\repos\openglathome\openglathome\openglathome.cpp(62,64): warning C4244:         ]
+C:\Users\Евгений\source\repos\openglathome\openglathome\openglathome.cpp(62,64): warning C4244:         and
+C:\Users\Евгений\source\repos\openglathome\openglathome\openglathome.cpp(62,64): warning C4244:         [
+C:\Users\Евгений\source\repos\openglathome\openglathome\openglathome.cpp(62,64): warning C4244:             t=float
+C:\Users\Евгений\source\repos\openglathome\openglathome\openglathome.cpp(62,64): warning C4244:         ]
+C:\Users\Евгений\source\repos\openglathome\openglathome\openglathome.cpp(62,49): warning C4244: аргумент: преобразование "t" в "t", возможна потеря данных
+C:\Users\Евгений\source\repos\openglathome\openglathome\openglathome.cpp(62,49): warning C4244:         with
+C:\Users\Евгений\source\repos\openglathome\openglathome\openglathome.cpp(62,49): warning C4244:         [
+C:\Users\Евгений\source\repos\openglathome\openglathome\openglathome.cpp(62,49): warning C4244:             t=int
+C:\Users\Евгений\source\repos\openglathome\openglathome\openglathome.cpp(62,49): warning C4244:         ]
+C:\Users\Евгений\source\repos\openglathome\openglathome\openglathome.cpp(62,49): warning C4244:         and
+C:\Users\Евгений\source\repos\openglathome\openglathome\openglathome.cpp(62,49): warning C4244:         [
+C:\Users\Евгений\source\repos\openglathome\openglathome\openglathome.cpp(62,49): warning C4244:             t=float
+C:\Users\Евгений\source\repos\openglathome\openglathome\openglathome.cpp(62,49): warning C4244:         ]
+C:\Users\Евгений\source\repos\openglathome\openglathome\openglathome.cpp(62,34): warning C4244: аргумент: преобразование "t" в "t", возможна потеря данных
+C:\Users\Евгений\source\repos\openglathome\openglathome\openglathome.cpp(62,34): warning C4244:         with
+C:\Users\Евгений\source\repos\openglathome\openglathome\openglathome.cpp(62,34): warning C4244:         [
+C:\Users\Евгений\source\repos\openglathome\openglathome\openglathome.cpp(62,34): warning C4244:             t=int
+C:\Users\Евгений\source\repos\openglathome\openglathome\openglathome.cpp(62,34): warning C4244:         ]
+C:\Users\Евгений\source\repos\openglathome\openglathome\openglathome.cpp(62,34): warning C4244:         and
+C:\Users\Евгений\source\repos\openglathome\openglathome\openglathome.cpp(62,34): warning C4244:         [
+C:\Users\Евгений\source\repos\openglathome\openglathome\openglathome.cpp(62,34): warning C4244:             t=float
+C:\Users\Евгений\source\repos\openglathome\openglathome\openglathome.cpp(62,34): warning C4244:         ]
+C:\Users\Евгений\source\repos\openglathome\openglathome\openglathome.cpp(84,28): warning C4244: *=: преобразование "float" в "unsigned char", возможна потеря данных
+C:\Users\Евгений\source\repos\openglathome\openglathome\openglathome.cpp(85,28): warning C4244: *=: преобразование "float" в "unsigned char", возможна потеря данных
+C:\Users\Евгений\source\repos\openglathome\openglathome\openglathome.cpp(86,28): warning C4244: *=: преобразование "float" в "unsigned char", возможна потеря данных
+C:\Users\Евгений\source\repos\openglathome\openglathome\openglathome.cpp(88,33): warning C4244: аргумент: преобразование "t" в "int", возможна потеря данных
+C:\Users\Евгений\source\repos\openglathome\openglathome\openglathome.cpp(88,33): warning C4244:         with
+C:\Users\Евгений\source\repos\openglathome\openglathome\openglathome.cpp(88,33): warning C4244:         [
+C:\Users\Евгений\source\repos\openglathome\openglathome\openglathome.cpp(88,33): warning C4244:             t=float
+C:\Users\Евгений\source\repos\openglathome\openglathome\openglathome.cpp(88,33): warning C4244:         ]
+C:\Users\Евгений\source\repos\openglathome\openglathome\openglathome.cpp(88,28): warning C4244: аргумент: преобразование "t" в "int", возможна потеря данных
+C:\Users\Евгений\source\repos\openglathome\openglathome\openglathome.cpp(88,28): warning C4244:         with
+C:\Users\Евгений\source\repos\openglathome\openglathome\openglathome.cpp(88,28): warning C4244:         [
+C:\Users\Евгений\source\repos\openglathome\openglathome\openglathome.cpp(88,28): warning C4244:             t=float
+C:\Users\Евгений\source\repos\openglathome\openglathome\openglathome.cpp(88,28): warning C4244:         ]
+  openglathome.vcxproj -> C:\Users\Евгений\source\repos\openglathome\x64\Debug\openglathome.exe
