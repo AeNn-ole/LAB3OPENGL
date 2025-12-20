@@ -1,37 +1,37 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\\u0415\u0432\u0433\u0435\u043D\u0438\u0439\\source\\repos\\openglathome\\",
+  "WorkspaceRootPath": "C:\\Users\\\u0415\u0432\u0433\u0435\u043D\u0438\u0439\\Documents\\GitHub\\LAB3OPENGL\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{F8438450-E3F6-49B6-A132-CB389EF0682E}|openglathome\\openglathome.vcxproj|C:\\Users\\\u0415\u0432\u0433\u0435\u043D\u0438\u0439\\source\\repos\\openglathome\\openglathome\\camera.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{F8438450-E3F6-49B6-A132-CB389EF0682E}|openglathome\\openglathome.vcxproj|solutionrelative:openglathome\\camera.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F8438450-E3F6-49B6-A132-CB389EF0682E}|openglathome\\openglathome.vcxproj|C:\\Users\\\u0415\u0432\u0433\u0435\u043D\u0438\u0439\\source\\repos\\openglathome\\openglathome\\geometry.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{F8438450-E3F6-49B6-A132-CB389EF0682E}|openglathome\\openglathome.vcxproj|solutionrelative:openglathome\\geometry.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F8438450-E3F6-49B6-A132-CB389EF0682E}|openglathome\\openglathome.vcxproj|C:\\Users\\\u0415\u0432\u0433\u0435\u043D\u0438\u0439\\source\\repos\\openglathome\\openglathome\\tgaimage.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{F8438450-E3F6-49B6-A132-CB389EF0682E}|openglathome\\openglathome.vcxproj|solutionrelative:openglathome\\tgaimage.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F8438450-E3F6-49B6-A132-CB389EF0682E}|openglathome\\openglathome.vcxproj|C:\\Users\\\u0415\u0432\u0433\u0435\u043D\u0438\u0439\\source\\repos\\openglathome\\openglathome\\tgaimage.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{F8438450-E3F6-49B6-A132-CB389EF0682E}|openglathome\\openglathome.vcxproj|solutionrelative:openglathome\\tgaimage.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F8438450-E3F6-49B6-A132-CB389EF0682E}|openglathome\\openglathome.vcxproj|C:\\Users\\\u0415\u0432\u0433\u0435\u043D\u0438\u0439\\source\\repos\\openglathome\\openglathome\\openglathome.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "AbsoluteMoniker": "D:0:0:{F8438450-E3F6-49B6-A132-CB389EF0682E}|openglathome\\openglathome.vcxproj|C:\\Users\\\u0415\u0432\u0433\u0435\u043D\u0438\u0439\\Documents\\GitHub\\LAB3OPENGL\\openglathome\\openglathome.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{F8438450-E3F6-49B6-A132-CB389EF0682E}|openglathome\\openglathome.vcxproj|solutionrelative:openglathome\\openglathome.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F8438450-E3F6-49B6-A132-CB389EF0682E}|openglathome\\openglathome.vcxproj|C:\\Users\\\u0415\u0432\u0433\u0435\u043D\u0438\u0439\\source\\repos\\openglathome\\openglathome\\matrix.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "AbsoluteMoniker": "D:0:0:{F8438450-E3F6-49B6-A132-CB389EF0682E}|openglathome\\openglathome.vcxproj|C:\\Users\\\u0415\u0432\u0433\u0435\u043D\u0438\u0439\\Documents\\GitHub\\LAB3OPENGL\\openglathome\\camera.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{F8438450-E3F6-49B6-A132-CB389EF0682E}|openglathome\\openglathome.vcxproj|solutionrelative:openglathome\\camera.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8438450-E3F6-49B6-A132-CB389EF0682E}|openglathome\\openglathome.vcxproj|C:\\Users\\\u0415\u0432\u0433\u0435\u043D\u0438\u0439\\Documents\\GitHub\\LAB3OPENGL\\openglathome\\geometry.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{F8438450-E3F6-49B6-A132-CB389EF0682E}|openglathome\\openglathome.vcxproj|solutionrelative:openglathome\\geometry.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8438450-E3F6-49B6-A132-CB389EF0682E}|openglathome\\openglathome.vcxproj|C:\\Users\\\u0415\u0432\u0433\u0435\u043D\u0438\u0439\\Documents\\GitHub\\LAB3OPENGL\\openglathome\\tgaimage.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{F8438450-E3F6-49B6-A132-CB389EF0682E}|openglathome\\openglathome.vcxproj|solutionrelative:openglathome\\tgaimage.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8438450-E3F6-49B6-A132-CB389EF0682E}|openglathome\\openglathome.vcxproj|C:\\Users\\\u0415\u0432\u0433\u0435\u043D\u0438\u0439\\Documents\\GitHub\\LAB3OPENGL\\openglathome\\tgaimage.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{F8438450-E3F6-49B6-A132-CB389EF0682E}|openglathome\\openglathome.vcxproj|solutionrelative:openglathome\\tgaimage.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8438450-E3F6-49B6-A132-CB389EF0682E}|openglathome\\openglathome.vcxproj|C:\\Users\\\u0415\u0432\u0433\u0435\u043D\u0438\u0439\\Documents\\GitHub\\LAB3OPENGL\\openglathome\\matrix.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{F8438450-E3F6-49B6-A132-CB389EF0682E}|openglathome\\openglathome.vcxproj|solutionrelative:openglathome\\matrix.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F8438450-E3F6-49B6-A132-CB389EF0682E}|openglathome\\openglathome.vcxproj|C:\\Users\\\u0415\u0432\u0433\u0435\u043D\u0438\u0439\\source\\repos\\openglathome\\openglathome\\model.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "AbsoluteMoniker": "D:0:0:{F8438450-E3F6-49B6-A132-CB389EF0682E}|openglathome\\openglathome.vcxproj|C:\\Users\\\u0415\u0432\u0433\u0435\u043D\u0438\u0439\\Documents\\GitHub\\LAB3OPENGL\\openglathome\\model.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{F8438450-E3F6-49B6-A132-CB389EF0682E}|openglathome\\openglathome.vcxproj|solutionrelative:openglathome\\model.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F8438450-E3F6-49B6-A132-CB389EF0682E}|openglathome\\openglathome.vcxproj|C:\\Users\\\u0415\u0432\u0433\u0435\u043D\u0438\u0439\\source\\repos\\openglathome\\openglathome\\model.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "AbsoluteMoniker": "D:0:0:{F8438450-E3F6-49B6-A132-CB389EF0682E}|openglathome\\openglathome.vcxproj|C:\\Users\\\u0415\u0432\u0433\u0435\u043D\u0438\u0439\\Documents\\GitHub\\LAB3OPENGL\\openglathome\\model.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{F8438450-E3F6-49B6-A132-CB389EF0682E}|openglathome\\openglathome.vcxproj|solutionrelative:openglathome\\model.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     }
   ],
@@ -42,7 +42,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 5,
+          "SelectedChildIndex": 8,
           "Children": [
             {
               "$type": "Bookmark",
@@ -52,61 +52,57 @@
               "$type": "Document",
               "DocumentIndex": 5,
               "Title": "matrix.h",
-              "DocumentMoniker": "C:\\Users\\\u0415\u0432\u0433\u0435\u043D\u0438\u0439\\source\\repos\\openglathome\\openglathome\\matrix.h",
+              "DocumentMoniker": "C:\\Users\\\u0415\u0432\u0433\u0435\u043D\u0438\u0439\\Documents\\GitHub\\LAB3OPENGL\\openglathome\\matrix.h",
               "RelativeDocumentMoniker": "openglathome\\matrix.h",
-              "ToolTip": "C:\\Users\\\u0415\u0432\u0433\u0435\u043D\u0438\u0439\\source\\repos\\openglathome\\openglathome\\matrix.h",
+              "ToolTip": "C:\\Users\\\u0415\u0432\u0433\u0435\u043D\u0438\u0439\\Documents\\GitHub\\LAB3OPENGL\\openglathome\\matrix.h",
               "RelativeToolTip": "openglathome\\matrix.h",
               "ViewState": "AgIAAA0AAAAAAAAAAAAAwEQAAAAWAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2025-12-19T13:54:25.458Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-19T13:54:25.458Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 6,
               "Title": "model.cpp",
-              "DocumentMoniker": "C:\\Users\\\u0415\u0432\u0433\u0435\u043D\u0438\u0439\\source\\repos\\openglathome\\openglathome\\model.cpp",
+              "DocumentMoniker": "C:\\Users\\\u0415\u0432\u0433\u0435\u043D\u0438\u0439\\Documents\\GitHub\\LAB3OPENGL\\openglathome\\model.cpp",
               "RelativeDocumentMoniker": "openglathome\\model.cpp",
-              "ToolTip": "C:\\Users\\\u0415\u0432\u0433\u0435\u043D\u0438\u0439\\source\\repos\\openglathome\\openglathome\\model.cpp",
+              "ToolTip": "C:\\Users\\\u0415\u0432\u0433\u0435\u043D\u0438\u0439\\Documents\\GitHub\\LAB3OPENGL\\openglathome\\model.cpp",
               "RelativeToolTip": "openglathome\\model.cpp",
               "ViewState": "AgIAAB8AAAAAAAAAAAAAwFYAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2025-12-19T13:54:11.072Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-19T13:54:11.072Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 7,
               "Title": "model.h",
-              "DocumentMoniker": "C:\\Users\\\u0415\u0432\u0433\u0435\u043D\u0438\u0439\\source\\repos\\openglathome\\openglathome\\model.h",
+              "DocumentMoniker": "C:\\Users\\\u0415\u0432\u0433\u0435\u043D\u0438\u0439\\Documents\\GitHub\\LAB3OPENGL\\openglathome\\model.h",
               "RelativeDocumentMoniker": "openglathome\\model.h",
-              "ToolTip": "C:\\Users\\\u0415\u0432\u0433\u0435\u043D\u0438\u0439\\source\\repos\\openglathome\\openglathome\\model.h",
+              "ToolTip": "C:\\Users\\\u0415\u0432\u0433\u0435\u043D\u0438\u0439\\Documents\\GitHub\\LAB3OPENGL\\openglathome\\model.h",
               "RelativeToolTip": "openglathome\\model.h",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAAAUAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2025-12-19T13:54:03.852Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-19T13:54:03.852Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "tgaimage.h",
-              "DocumentMoniker": "C:\\Users\\\u0415\u0432\u0433\u0435\u043D\u0438\u0439\\source\\repos\\openglathome\\openglathome\\tgaimage.h",
+              "DocumentMoniker": "C:\\Users\\\u0415\u0432\u0433\u0435\u043D\u0438\u0439\\Documents\\GitHub\\LAB3OPENGL\\openglathome\\tgaimage.h",
               "RelativeDocumentMoniker": "openglathome\\tgaimage.h",
-              "ToolTip": "C:\\Users\\\u0415\u0432\u0433\u0435\u043D\u0438\u0439\\source\\repos\\openglathome\\openglathome\\tgaimage.h",
+              "ToolTip": "C:\\Users\\\u0415\u0432\u0433\u0435\u043D\u0438\u0439\\Documents\\GitHub\\LAB3OPENGL\\openglathome\\tgaimage.h",
               "RelativeToolTip": "openglathome\\tgaimage.h",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAF8AAAAUAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2025-12-19T13:53:51.52Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-19T13:53:51.52Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "camera.h",
-              "DocumentMoniker": "C:\\Users\\\u0415\u0432\u0433\u0435\u043D\u0438\u0439\\source\\repos\\openglathome\\openglathome\\camera.h",
+              "DocumentMoniker": "C:\\Users\\\u0415\u0432\u0433\u0435\u043D\u0438\u0439\\Documents\\GitHub\\LAB3OPENGL\\openglathome\\camera.h",
               "RelativeDocumentMoniker": "openglathome\\camera.h",
-              "ToolTip": "C:\\Users\\\u0415\u0432\u0433\u0435\u043D\u0438\u0439\\source\\repos\\openglathome\\openglathome\\camera.h",
+              "ToolTip": "C:\\Users\\\u0415\u0432\u0433\u0435\u043D\u0438\u0439\\Documents\\GitHub\\LAB3OPENGL\\openglathome\\camera.h",
               "RelativeToolTip": "openglathome\\camera.h",
               "ViewState": "AgIAAA0AAAAAAAAAAAAYwDsAAAAWAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
@@ -115,39 +111,37 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "geometry.h",
-              "DocumentMoniker": "C:\\Users\\\u0415\u0432\u0433\u0435\u043D\u0438\u0439\\source\\repos\\openglathome\\openglathome\\geometry.h",
+              "DocumentMoniker": "C:\\Users\\\u0415\u0432\u0433\u0435\u043D\u0438\u0439\\Documents\\GitHub\\LAB3OPENGL\\openglathome\\geometry.h",
               "RelativeDocumentMoniker": "openglathome\\geometry.h",
-              "ToolTip": "C:\\Users\\\u0415\u0432\u0433\u0435\u043D\u0438\u0439\\source\\repos\\openglathome\\openglathome\\geometry.h",
+              "ToolTip": "C:\\Users\\\u0415\u0432\u0433\u0435\u043D\u0438\u0439\\Documents\\GitHub\\LAB3OPENGL\\openglathome\\geometry.h",
               "RelativeToolTip": "openglathome\\geometry.h",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAFMAAAAXAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2025-12-19T13:53:33.139Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-19T13:53:33.139Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "tgaimage.cpp",
-              "DocumentMoniker": "C:\\Users\\\u0415\u0432\u0433\u0435\u043D\u0438\u0439\\source\\repos\\openglathome\\openglathome\\tgaimage.cpp",
+              "DocumentMoniker": "C:\\Users\\\u0415\u0432\u0433\u0435\u043D\u0438\u0439\\Documents\\GitHub\\LAB3OPENGL\\openglathome\\tgaimage.cpp",
               "RelativeDocumentMoniker": "openglathome\\tgaimage.cpp",
-              "ToolTip": "C:\\Users\\\u0415\u0432\u0433\u0435\u043D\u0438\u0439\\source\\repos\\openglathome\\openglathome\\tgaimage.cpp",
+              "ToolTip": "C:\\Users\\\u0415\u0432\u0433\u0435\u043D\u0438\u0439\\Documents\\GitHub\\LAB3OPENGL\\openglathome\\tgaimage.cpp",
               "RelativeToolTip": "openglathome\\tgaimage.cpp",
               "ViewState": "AgIAACAAAAAAAAAAAAAAwGIBAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2025-12-19T13:53:11.828Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-19T13:53:11.828Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 0,
               "Title": "openglathome.cpp",
-              "DocumentMoniker": "C:\\Users\\\u0415\u0432\u0433\u0435\u043D\u0438\u0439\\source\\repos\\openglathome\\openglathome\\openglathome.cpp",
+              "DocumentMoniker": "C:\\Users\\\u0415\u0432\u0433\u0435\u043D\u0438\u0439\\Documents\\GitHub\\LAB3OPENGL\\openglathome\\openglathome.cpp",
               "RelativeDocumentMoniker": "openglathome\\openglathome.cpp",
-              "ToolTip": "C:\\Users\\\u0415\u0432\u0433\u0435\u043D\u0438\u0439\\source\\repos\\openglathome\\openglathome\\openglathome.cpp",
+              "ToolTip": "C:\\Users\\\u0415\u0432\u0433\u0435\u043D\u0438\u0439\\Documents\\GitHub\\LAB3OPENGL\\openglathome\\openglathome.cpp",
               "RelativeToolTip": "openglathome\\openglathome.cpp",
-              "ViewState": "AgIAAHEAAAAAAAAAAAAAwGgAAAAWAAAAAAAAAA==",
+              "ViewState": "AgIAAK4AAAAAAAAAAAAAAMMAAAAPAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2025-12-05T14:30:47.017Z",
               "EditorCaption": ""
